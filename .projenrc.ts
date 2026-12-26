@@ -27,7 +27,7 @@ const project = new Project({
     devDeps: [
       '@langri-sha/projen-project@*',
       '@langri-sha/tsconfig@3.0.0',
-      '@types/node@24.19.5',
+      '@types/node@26.6.12',
       'prettier@3.10.3',
     ],
     peerDeps: ['prettier@^3.0.0'],
