@@ -16,7 +16,7 @@ const project = new Project({
     keywords: ['prettier', 'prettier-config'],
     license: 'MIT',
     licensed: true,
-    minNodeVersion: '24.22.1',
+    minNodeVersion: '26.15.0',
     peerDependencyOptions: {
       pinnedDevDependency: false,
     },
